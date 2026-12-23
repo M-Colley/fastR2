@@ -39,7 +39,8 @@ Suggests:
     cubature,
     knitr,
     mosaicData,
-    rmarkdown
+    rmarkdown,
+    testthat
 VignetteBuilder: knitr
 LazyLoad: yes
 LazyData: yes

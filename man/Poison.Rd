@@ -24,7 +24,7 @@ animals is completely randomized.
 }
 \examples{
 
-data(poison)
+data(Poison)
 poison.lm <- lm(time~factor(poison) * factor(treatment), data = Poison) 
 plot(poison.lm,w = c(4,2))
 anova(poison.lm)
